@@ -1,0 +1,19 @@
+# Polymarket Trading System Dependencies
+
+# Core
+requests>=2.28.0
+sqlite3
+
+# Web Framework
+flask>=2.3.0
+
+# Data Analysis
+numpy>=1.21.0
+pandas>=1.4.0
+
+# Optional: Production web server
+gunicorn>=20.1.0
+
+# Optional: Enhanced dashboard
+chart.js>=4.0.0
+tailwindcss>=3.0.0
